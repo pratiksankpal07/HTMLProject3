@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Registration Form</title>
+    <style>
+    .menubar{
+      background-color: black;
+      width: 100%;
+      position: fixed;
+      top: 0px;
+    }
+    a{
+      color: white;
+      text-decoration: none;
+    }
+    a:hover{
+      color: aqua;
+    }
+   </style>
+   <br><br>
+</head>
+<body>
+
+    <h1 align="center"> Registration Form</h1>
+    
+    <div class="menubar">
+    <table width="100%">
+      <tr>
+        <th><a href="index.html">Home</a></th>
+        <th><a href="About us.html">About</a></th>
+        <th><a href="student.html">Student</a></th>
+        <th><a href="Login.html">Login</a></th>
+        <th><a href="Registration.html">Registration</a></th>
+        <th><a href="Contact.html">Contact</a></th>
+      </tr>
+    </table>
+  </div>
+  <br><br>
+
+    <form align="Center">
+
+        Full Name:
+        <input type="text" placeholder="Enter your name">
+        <br><br>
+
+        Email:
+        <input type="email" placeholder="Enter your email">
+        <br><br>
+
+        Phone Number:
+        <input type="tel" placeholder="Enter phone number">
+        <br><br>
+
+        Gender:
+        <input type="radio" name="gender"> Male
+        <input type="radio" name="gender"> Female
+        <input type="radio" name="gender"> Other
+        <br><br>
+
+        Date of Birth:
+        <input type="date">
+        <br><br>
+
+        Address:
+        <textarea placeholder="Enter your address"></textarea>
+        <br><br>
+
+        Select Course:
+        <select>
+            <option>Select Course</option>
+            <option>BCA</option>
+            <option>BBA</option>
+            <option>BSC</option>
+            <option>MCA</option>
+        </select>
+        <br><br>
+
+        Password:
+        <input type="password">
+        <br><br>
+
+        <input type="submit" value="Register">
+
+        <input type="reset" value="Clear">
+
+    </form>
+
+</body>
+</html>
